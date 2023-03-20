@@ -114,7 +114,7 @@ result.to_excel(f'/Users/wojciechwiertelak/python/Idiodynamic/Data/{file_name}_R
 
 
 
-print(sample(db, 'question', 'MAJA'))
+#print(sample(db, 'question', 'MAJA'))
 
         
 
